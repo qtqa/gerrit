@@ -245,8 +245,8 @@ importers:
         specifier: ^4.49.0
         version: 4.53.3
       terser:
-        specifier: ~5.39.0
-        version: 5.39.2
+        specifier: ~5.51.3
+        version: 5.51.4
       ts-lit-plugin:
         specifier: ^2.0.2
         version: 2.0.2
@@ -2564,8 +2564,8 @@ packages:
     resolution: {integrity: sha512-g9ljZiwki/LfxmQADO3dEY1CbpmXT5Hm2fJ+QaGKwSXUylMybePR7/67YW7jOrrvjEgL1Fmz5kzyAjWVWLlucg==}
     engines: {node: '>=6'}
 
-  terser@5.39.2:
-    resolution: {integrity: sha512-yEPUmWve+VA78bI71BW70Dh0TuV4HHd+I5SHOAfS1+QBOmvmCiiffgjR8ryyEd3KIfvPGFqoADt8LdQ6XpXIvg==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5287,7 +5287,7 @@ snapshots:
 
   tapable@2.3.0: {}
 
-  terser@5.39.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.15.0
